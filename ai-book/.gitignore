@@ -1,0 +1,58 @@
+# Gitignore for AI/Spec-Driven Book Project
+
+# Docusaurus specific
+.docusaurus/
+build/
+docs/docusaurus-build-cache/ # If Docusaurus has its own build cache
+
+# Node.js (for Docusaurus)
+node_modules/
+package-lock.json
+yarn.lock
+npm-debug.log*
+
+# Python (for ROS 2 agents, scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+
+# General development
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.log
+.env
+.env.*local
+
+# Simulation artifacts (Gazebo, Unity, Isaac Sim)
+# These can be large and are often generated
+*.sdf.json # Example for Gazebo generated files
+*.urdf.yaml # Example for ROS generated files
+*.unityproj
+*.asset
+*.prefab
+Library/
+Temp/
+Obj/
+Build/
+Logs/
+Packages/
+UserSettings/
+
+# ROS 2 specific
+install/
+log/
+build/
+.ros/
+
+# Other generated files
+*.out
+*.exe
